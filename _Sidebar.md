@@ -1,5 +1,8 @@
  [Home]
-  * [Algorithms](https://github.com/boiche/Data-structures/tree/master/Algorithms)
+  * Algorithms
+    * Graphs
+      * Dijkstra
+      * Traversing
   * [Data structures]
     * [Graphs]
     * [Linear]
