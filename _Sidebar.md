@@ -46,6 +46,6 @@
           * Postorder traversal
           * Preorder traversal
       * Disjoint set union (DSU)
-      * Trie
+      * [Trie](https://github.com/boiche/Data-structures/wiki/Trie)
   * Design patterns
   * Miscellaneous
