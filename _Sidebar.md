@@ -43,6 +43,7 @@
         * Binary tree
           * Inorder traversal
           * Level order traversal
+          * Morris traversal
           * Postorder traversal
           * Preorder traversal
       * Disjoint set union (DSU)
