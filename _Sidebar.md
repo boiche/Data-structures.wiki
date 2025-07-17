@@ -49,4 +49,14 @@
       * Disjoint set union (DSU)
       * [Trie](https://github.com/boiche/Data-structures/wiki/Trie)
   * Design patterns
+    * Behavioral
+    * Creational  
+    * Structural
+      * Adapter
+      * Bridge    
+      * Composite
+      * Decorator
+      * Facade
+      * Flyweight
+      * Proxy
   * Miscellaneous
