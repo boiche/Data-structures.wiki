@@ -53,7 +53,7 @@
     * Creational  
     * Structural
       * Adapter
-      * Bridge    
+      * [Bridge](https://github.com/boiche/Data-structures/wiki/Bridge)    
       * Composite
       * Decorator
       * Facade
