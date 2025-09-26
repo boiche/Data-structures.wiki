@@ -50,11 +50,27 @@
       * [Trie](https://github.com/boiche/Data-structures/wiki/Trie)
   * Design patterns
     * Behavioral
-    * Creational  
+      * Chain of responsibility
+      * Command
+      * Iterator
+      * Mediator
+      * Memento
+      * Observer
+      * State
+      * Strategy
+      * Template method
+      * Visitor
+    * Creational 
+      * Abstract factory
+      * Builder
+      * Dependency injection
+      * Factory method
+      * Prototype
+      * Singleton
     * Structural
       * Adapter
       * [Bridge](https://github.com/boiche/Data-structures/wiki/Bridge)    
-      * Composite
+      * [Composite](https://github.com/boiche/Data-structures/wiki/Composite)
       * Decorator
       * Facade
       * Flyweight
