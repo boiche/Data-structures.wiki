@@ -51,7 +51,7 @@
   * Design patterns
     * Behavioral
       * Chain of responsibility
-      * Command
+      * [Command](https://github.com/boiche/Data-structures/wiki/Command)
       * Iterator
       * Mediator
       * Memento
