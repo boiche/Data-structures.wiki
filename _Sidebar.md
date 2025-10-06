@@ -57,7 +57,7 @@
       * Memento
       * Observer
       * State
-      * Strategy
+      * [Strategy](https://github.com/boiche/Data-structures/wiki/Strategy)
       * Template method
       * Visitor
     * Creational 
