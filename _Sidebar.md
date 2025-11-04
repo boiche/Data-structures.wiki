@@ -62,7 +62,7 @@
       * Visitor
     * Creational 
       * Abstract factory
-      * Builder
+      * [Builder](https://github.com/boiche/Data-structures/wiki/Builder)
       * Dependency injection
       * Factory method
       * Prototype
