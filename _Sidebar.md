@@ -66,7 +66,7 @@
       * Dependency injection
       * Factory method
       * Prototype
-      * Singleton
+      * [Singleton](https://github.com/boiche/Data-structures/wiki/Singleton)
     * Structural
       * Adapter
       * [Bridge](https://github.com/boiche/Data-structures/wiki/Bridge)    
