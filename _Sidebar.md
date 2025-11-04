@@ -68,7 +68,7 @@
       * Prototype
       * [Singleton](https://github.com/boiche/Data-structures/wiki/Singleton)
     * Structural
-      * Adapter
+      * [Adapter](https://github.com/boiche/Data-structures/wiki/Adapter)
       * [Bridge](https://github.com/boiche/Data-structures/wiki/Bridge)    
       * [Composite](https://github.com/boiche/Data-structures/wiki/Composite)
       * Decorator
